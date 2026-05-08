@@ -246,6 +246,9 @@ NS_ASSUME_NONNULL_BEGIN
 
 /// 通知APP 玩家麦克风状态准备OK MG_COMMON_GAME_PLAYER_MIC_STATE
 - (void)onGameMgCommonGamePlayerMicState:(nonnull id <ISudFSMStateHandle>)handle model:(MgCommonGamePlayerMicState *)model;
+
+/// 通知app下载自定义资源结果 MG_COMMON_GAME_LOAD_CONFIG_UI_RESULT
+- (void)onGameMgCommonGameLoadConfigUiResult:(nonnull id <ISudFSMStateHandle>)handle model:(MgCommonGameLoadConfigUiResult *)model;
 #pragma mark - 互动礼物<火箭>
 
 /// 礼物配置文件(火箭) MG_CUSTOM_ROCKET_CONFIG

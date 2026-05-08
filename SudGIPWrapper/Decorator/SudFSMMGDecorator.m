@@ -804,6 +804,12 @@
             [self.listener onGameMgCommonGamePlayerMicState:handle model:m];
             return;
         }
+    } else if ([state isEqualToString:MG_COMMON_GAME_LOAD_CONFIG_UI_RESULT]) {
+        MgCommonGameLoadConfigUiResult *m = [MgCommonGameLoadConfigUiResult mj_objectWithKeyValues:dataJson];
+        if (self.listener != nil && [self.listener respondsToSelector:@selector(onGameMgCommonGameLoadConfigUiResult:model:)]) {
+            [self.listener onGameMgCommonGameLoadConfigUiResult:handle model:m];
+            return;
+        }
     }
     
     if ([self.listener respondsToSelector:@selector(onGameStateChange:state:dataJson:)]) {
