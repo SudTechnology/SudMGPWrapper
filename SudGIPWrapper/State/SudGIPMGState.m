@@ -8,7 +8,7 @@
 //
 
 #import "SudGIPMGState.h"
-#import "MJExtension.h"
+#import <MJExtension/MJExtension.h>
 
 @implementation GamePublicText
 + (NSDictionary *)mj_replacedKeyFromPropertyName {
