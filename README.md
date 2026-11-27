@@ -11,7 +11,7 @@ SudMGPWrapper是居于SudMGP SDK的封装，便于与SudMGP SDK进行交互
 `SudGIPWrapper` 支持 iOS 11.0 及以上，会自动引入标准版 `SudGIP` 1.6.10 和 `MJExtension`。
 
 1. 在 Xcode 中选择 **File > Add Package Dependencies…**，输入 `https://github.com/SudTechnology/SudMGPWrapper.git`。
-2. 将 **Dependency Rule** 设为 **Exact Version**，输入 `1.6.5`。
+2. 将 **Dependency Rule** 设为 **Exact Version**，输入 `1.6.6`。
 3. 将 `SudGIPWrapper` 产品添加到 App target。
 
 ```swift

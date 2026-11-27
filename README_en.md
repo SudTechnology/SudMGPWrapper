@@ -7,7 +7,7 @@ SudMGPWrapper is a wrapper based on the SudMGP SDK designed to simplify interact
 `SudGIPWrapper` supports iOS 11.0 or later and automatically adds the standard `SudGIP` 1.6.10 SDK and `MJExtension`.
 
 1. In Xcode, choose **File > Add Package Dependencies…** and enter `https://github.com/SudTechnology/SudMGPWrapper.git`.
-2. Set **Dependency Rule** to **Exact Version** and enter `1.6.5`.
+2. Set **Dependency Rule** to **Exact Version** and enter `1.6.6`.
 3. Add the `SudGIPWrapper` product to your app target.
 
 ```swift
