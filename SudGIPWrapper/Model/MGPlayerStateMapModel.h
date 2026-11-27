@@ -7,6 +7,8 @@
 //  Created by Mary on 2022/2/19.
 //
 
+#import <Foundation/Foundation.h>
+
 NS_ASSUME_NONNULL_BEGIN
 
 /// 存储玩家Map模型

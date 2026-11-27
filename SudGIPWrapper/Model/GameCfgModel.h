@@ -7,6 +7,8 @@
 //  Created by Mary on 2022/2/17.
 //
 
+#import <Foundation/Foundation.h>
+
 NS_ASSUME_NONNULL_BEGIN
 
 /// 游戏配置model

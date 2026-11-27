@@ -10,7 +10,11 @@
 #import "SudFSMMGDecorator.h"
 #import "GameViewInfoModel.h"
 #import "MGPlayerStateMapModel.h"
+#if __has_include(<MJExtension/MJExtension.h>)
 #import <MJExtension/MJExtension.h>
+#else
+#import <MJExtension.h>
+#endif
 
 @interface SudFSMMGDecorator ()
 /// 事件处理器

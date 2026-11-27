@@ -8,7 +8,11 @@
 //
 
 #import <Foundation/Foundation.h>
+#if __has_include("../State/SudGIPMGState.h")
+#import "../State/SudGIPMGState.h"
+#else
 #import "SudGIPMGState.h"
+#endif
 
 NS_ASSUME_NONNULL_BEGIN
 

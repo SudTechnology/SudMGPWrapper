@@ -7,6 +7,8 @@
 //  Created by Mary on 2022/2/19.
 //
 
+#import <Foundation/Foundation.h>
+
 #pragma mark - 3d语聊房<火箭>
 
 /// 设置房间配置

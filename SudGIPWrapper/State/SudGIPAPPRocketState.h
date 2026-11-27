@@ -7,6 +7,8 @@
 //  Created by Mary on 2022/2/19.
 //
 
+#import <Foundation/Foundation.h>
+
 #pragma mark - 互动礼物<火箭>
 
 /// 礼物配置文件(火箭)

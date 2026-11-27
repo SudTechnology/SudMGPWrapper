@@ -6,7 +6,11 @@
 //
 
 #import "SudGIPAPPAudio3dState.h"
+#if __has_include(<MJExtension/MJExtension.h>)
 #import <MJExtension/MJExtension.h>
+#else
+#import <MJExtension.h>
+#endif
 
 /// 设置房间配置数据模型
 @implementation AppCustomCrSetRoomConfigModel

@@ -8,7 +8,11 @@
 //
 
 #import "SudFSTAPPDecorator.h"
+#if __has_include(<MJExtension/MJExtension.h>)
 #import <MJExtension/MJExtension.h>
+#else
+#import <MJExtension.h>
+#endif
 #import "SudGIPAPPState.h"
 
 @implementation SudFSTAPPDecorator

@@ -8,7 +8,11 @@
 //
 
 #import "GameCfgModel.h"
+#if __has_include(<MJExtension/MJExtension.h>)
 #import <MJExtension/MJExtension.h>
+#else
+#import <MJExtension.h>
+#endif
 
 @implementation LobbyPlayerCaptainIcon
 

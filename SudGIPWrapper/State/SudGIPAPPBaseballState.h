@@ -7,6 +7,8 @@
 //  Created by Mary on 2022/2/19.
 //
 
+#import <Foundation/Foundation.h>
+
 #pragma mark - 互动礼物<棒球>
 
 /// 查询排行榜数据(棒球)
