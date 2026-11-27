@@ -1,4 +1,4 @@
-## SudMGPWrapper
+## SudGIPWrapper
 
 SudMGPWrapper is a wrapper based on the SudMGP SDK designed to simplify interaction with the SDK. Users can choose between the standard version SDK, which supports more games, or the Lite version SDK, which only supports certain games. For detailed information on supported games, please refer to the [detailed game support list](https://docs.sud.tech/en-US/app/Client/StartUp.html).
 

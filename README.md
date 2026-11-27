@@ -1,5 +1,5 @@
 [Endglish](README_en.md)
-## SudMGPWrapper
+## SudGIPWrapper
 
 SudMGPWrapper是居于SudMGP SDK的封装，便于与SudMGP SDK进行交互
 
